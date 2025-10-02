@@ -1,0 +1,15 @@
+"""Sequence VIII"""
+
+
+def main():
+    """main"""
+    n = int(input().strip())
+
+    for i in range(1, n+1):
+        row = []
+        for j in range(1, i+1):
+            row.append(f"{j:02}")
+        spaces = "   " * (n - i)
+        print(spaces + " ".join(row))
+
+main()

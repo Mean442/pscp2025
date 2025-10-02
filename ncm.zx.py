@@ -1,0 +1,2 @@
+D = {}
+Dick = input().split()
